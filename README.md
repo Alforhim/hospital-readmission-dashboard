@@ -2,6 +2,7 @@
 
 Interactive healthcare analytics dashboard built with:
 
+- AI agents
 - Python
 - Pandas
 - SQL
@@ -10,7 +11,7 @@ Interactive healthcare analytics dashboard built with:
 
 ## Project Objective
 
-Explore historical hospital readmission patterns and identify encounter characteristics associated with increased readmission rates.
+Utilizing detailed AI prompts, analyze a Kaggle data set and build a Steamlit dashboard to explore historical hospital readmission patterns and identify encounter characteristics associated with increased readmission rates.
 
 ## Dataset
 
