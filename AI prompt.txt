@@ -107,7 +107,7 @@ Work in phases. Do not generate the entire application immediately.
 
 First inspect the dataset, explain its structure, and propose a cleaning strategy. Then wait for my approval before proceeding.
 
-Explain the code as you build it. I need to understand the SQL queries, Python functions, calculations, and visualizations because I will be presenting this project during a job interview.
+Explain the code as you build it. I need to understand the SQL queries, Python functions, calculations, and visualizations.
 
 Do not fabricate data, statistics, insights, or business results. Every displayed metric must be calculated from the actual dataset.
 
