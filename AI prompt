@@ -1,0 +1,114 @@
+Project: Hospital Readmission & Clinical Outcomes Analytics Dashboard
+
+Act as a senior healthcare data analyst, Python developer, SQL developer, and data visualization specialist.
+
+I am building a personal portfolio project to demonstrate skills relevant to a Clinical Outcomes AI Data Analyst position at a major children's hospital.
+
+I have downloaded the Diabetes 130-US Hospitals dataset from Kaggle/UCI. The dataset contains historical hospital encounters and information about patient demographics, admission characteristics, length of stay, medications, laboratory results, previous hospital visits, and readmission status.
+
+1. Business Problem
+
+Hospitals need to understand historical patterns associated with patient readmissions to identify opportunities for improving care coordination, patient outcomes, and operational efficiency.
+
+Build an analytics solution that helps hospital administrators explore historical readmission trends and identify patient populations and encounter characteristics associated with higher readmission rates.
+
+2. Technology Requirements
+
+Use:
+
+Python
+Pandas
+SQL
+SQLite or DuckDB
+Streamlit
+Plotly
+3. Phase One: Data Exploration and Cleaning
+
+Before building anything:
+
+Inspect the CSV file and explain every column.
+Identify missing values, duplicates, inconsistent data types, and unusual values.
+Explain how you will handle missing values.
+Identify categorical and numerical variables.
+Explain the meaning of the readmitted column:
+<30 = readmitted within 30 days
+30 = readmitted after 30 days
+NO = not readmitted
+Create a reproducible data-cleaning script.
+Preserve the original dataset.
+
+Do not make assumptions about the dataset without inspecting it.
+
+4. Phase Two: SQL Analytics
+
+Create a relational database and write SQL queries to answer:
+
+What is the total number of hospital encounters?
+What percentage of encounters resulted in readmission within 30 days?
+What is the average length of hospital stay?
+Which age groups have the highest readmission rates?
+How does previous inpatient utilization relate to readmission?
+How do admission types compare?
+How do HbA1c test results differ across readmission categories?
+How do medication counts compare across readmission categories?
+
+Include explanations of each query and its business purpose.
+
+5. Phase Three: Interactive Dashboard
+
+Build a professional, interactive Streamlit dashboard.
+
+Dashboard sections:
+
+A. Executive Overview
+
+Total encounters
+30-day readmission rate
+Average length of stay
+Readmission distribution
+
+B. Patient Demographics
+
+Readmission rate by age group
+Demographic breakdowns
+Interactive filters
+
+C. Hospital Utilization
+
+Average length of stay by readmission status
+Previous inpatient visits
+Emergency visits
+Laboratory and medication utilization
+
+D. Clinical Outcomes
+
+Readmission patterns by HbA1c results
+Readmission patterns by admission type
+Readmission patterns by number of diagnoses
+
+E. Insights and Recommendations
+
+Identify the most notable patterns in the dataset.
+Explain why each finding matters operationally.
+Distinguish correlation from causation.
+Do not make clinical recommendations or claim that the data establishes causation.
+6. Phase Four: Data Quality and Validation
+
+Include:
+
+Missing value report
+Duplicate record checks
+Data type validation
+Metric calculation validation
+SQL versus Python aggregation comparisons
+7. Development Instructions
+
+Work in phases. Do not generate the entire application immediately.
+
+First inspect the dataset, explain its structure, and propose a cleaning strategy. Then wait for my approval before proceeding.
+
+Explain the code as you build it. I need to understand the SQL queries, Python functions, calculations, and visualizations because I will be presenting this project during a job interview.
+
+Do not fabricate data, statistics, insights, or business results. Every displayed metric must be calculated from the actual dataset.
+
+The final application should look professional and suitable for a healthcare analytics portfolio.
